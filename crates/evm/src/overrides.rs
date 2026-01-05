@@ -144,10 +144,11 @@ where
 
     // Create a new account marked as touched
     let mut acc = revm::state::Account {
-        info,
+        info: info.clone(),
         status: AccountStatus::Touched,
         storage: Default::default(),
         transaction_id: 0,
+        original_info: Box::new(info)
     };
 
     let storage_diff = match (account_override.state, account_override.state_diff) {

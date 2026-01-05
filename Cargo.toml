@@ -43,7 +43,7 @@ alloy-eip2124 = { version = "0.2", default-features = false }
 alloy-chains = { version = "0.2.0", default-features = false }
 alloy-eips = { version = "1.0.34", default-features = false }
 alloy-consensus = { version = "1.0.27", default-features = false }
-alloy-primitives = { version = "1.0.0", default-features = false }
+alloy-primitives = { version = "1.5.0", default-features = false }
 alloy-sol-types = { version = "1.0.0", default-features = false }
 alloy-hardforks = { version = "0.4.2" }
 alloy-rpc-types-eth = { version = "1.0.27", default-features = false }
@@ -56,8 +56,8 @@ op-alloy = { version = "0.22", default-features = false, features = [
 ] }
 
 # revm
-revm = { version = "33.0.0", default-features = false }
-op-revm = { version = "14.0.0", default-features = false }
+revm = { version = "33.1.0", default-features = false }
+op-revm = { version = "14.1.0", default-features = false }
 
 # misc
 auto_impl = "1"
@@ -69,8 +69,8 @@ test-case = "3"
 
 [patch.crates-io]
 # TODO: Remove once new revm version is published
-revm = { git = "https://github.com/0xforerunner/revm", rev = "195c8e9" }
-op-revm = { git = "https://github.com/0xforerunner/revm", rev = "195c8e9" }
+revm = { git = "https://github.com/0xOsiris/revm", rev = "431b972b35c8c285b4234ffe92fef644b24a44e7" }
+op-revm = { git = "https://github.com/0xOsiris/revm", rev = "431b972b35c8c285b4234ffe92fef644b24a44e7" }
 
 #alloy-hardforks = { git = "https://github.com/alloy-rs/hardforks", rev = "0fd230f5aa24c4f6a8c593918b7449df0c20f60a" }
 #alloy-op-hardforks = { git = "https://github.com/alloy-rs/hardforks", rev = "0fd230f5aa24c4f6a8c593918b7449df0c20f60a" }
