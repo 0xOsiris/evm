@@ -56,8 +56,8 @@ op-alloy = { version = "0.22", default-features = false, features = [
 ] }
 
 # revm
-revm = { version = "33.0.0", default-features = false }
-op-revm = { version = "14.0.0", default-features = false }
+revm = { version = "33.1.0", default-features = false }
+op-revm = { version = "14.1.0", default-features = false }
 
 # misc
 auto_impl = "1"
